@@ -1,0 +1,14 @@
+[project]
+name = "cloud-cost-anomaly-lab"
+version = "0.1.0"
+description = "Detect and explain cloud cost anomalies from CSV exports."
+requires-python = ">=3.10"
+authors = [{ name = "Sai Lokesh Pusala" }]
+
+[project.scripts]
+cloud-cost-anomaly-lab = "cost_anomaly_lab.cli:main"
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
